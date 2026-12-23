@@ -1,13 +1,15 @@
 # 🌌 Dying Star
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/223138745?s=200&v=4" alt="Star Deception Logo" width="200"/>
+  <img src="https://avatars.githubusercontent.com/u/223138745?s=200&v=4" alt="Dying Star Logo" width="200"/>
 </div>
 
 [Website](https://dyingstar-game.com)
 
 **Dying Star** is an **open source** immersive, community-driven **spatial MMO** game project.  
 Inspired by space operas, it offers an independent alternative to major titles in the genre, built by and for enthusiasts.
+
+🎮 **The game is playable**: alpha live since December 2026. Get the [launcher](https://github.com/DyingStar-game/launcher/releases/latest) and see [how to play](https://dyingstar-game.com/en/play).
 
 ---
 
@@ -69,6 +71,8 @@ You are:
 
 👉 **Welcome.**
 
+Start with the [developer documentation](https://developer.dyingstar-game.com/) (vision, guides for each team, tools), then say hello on [Discord](https://discord.gg/K4a2mwwBAM).
+
 Dying Star is an open adventure.  
 Fork. Contribute. Let's dream big. Together.
 
@@ -78,10 +82,11 @@ Fork. Contribute. Let's dream big. Together.
 
 - 🌐 [Website](https://dyingstar-game.com)
 - 💬 [Community Discord](https://discord.gg/K4a2mwwBAM)
-- 📂 [Technical documentation](#) *(coming soon)*
+- 📂 [Developer documentation](https://developer.dyingstar-game.com/)
 - 📦 [Available repositories](https://github.com/orgs/DyingStar-game/repositories)
 - 🧠 [Universe wiki](https://wiki.stardeception.com/share/5vf84esmdi/p/dying-star-wiki-oma1UdCMRB)
-- 🗺️ [Roadmap](#) *(coming soon)*
+- 📝 [Changelog](https://dyingstar-game.com/en/changelog)
+- 🎮 [Launcher (Windows, Linux)](https://github.com/DyingStar-game/launcher/releases/latest)
 
 ---
 
