@@ -82,9 +82,8 @@ Fork. Contribute. Let's dream big. Together.
 
 - 🌐 [Website](https://dyingstar-game.com)
 - 💬 [Community Discord](https://discord.gg/K4a2mwwBAM)
-- 📂 [Developer documentation](https://developer.dyingstar-game.com/)
+- 📂 [Wiki & documentation](https://developer.dyingstar-game.com/docs/)
 - 📦 [Available repositories](https://github.com/orgs/DyingStar-game/repositories)
-- 🧠 [Universe wiki](https://developer.dyingstar-game.com/docs/)
 - 📝 [Changelog](https://dyingstar-game.com/en/changelog)
 - 🎮 [Launcher (Windows, Linux)](https://github.com/DyingStar-game/launcher/releases/latest)
 
